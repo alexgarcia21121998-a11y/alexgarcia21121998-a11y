@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Alex Garcia 👋
 
-<!--
-**alexgarcia21121998-a11y/alexgarcia21121998-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a digital entrepreneur interested in web development, SEO, and building useful online tools.
 
-Here are some ideas to get you started:
+I enjoy developing browser-based solutions that make everyday digital tasks simpler and more accessible.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 My Projects
+
+### 🎬 VideoMate – Free YouTube Video Downloader
+
+An online tool designed to provide a simple way to download YouTube videos where downloading is permitted.
+
+🌐 **Website:** https://videomatedownloader.tech/
+
+### 📱 Free TikTok Video Downloader
+
+A browser-based tool designed to help users download TikTok videos they are authorized to save.
+
+🌐 **Website:** https://freetiktokvideodownloader.com/
+
+## 💻 Areas of Interest
+
+- Search Engine Optimization (SEO)
+- Web Development
+- Online Tools
+- Digital Products
+- Website Optimization
+
+## 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/alex-garcia-23bb24459/
+- VideoMate: https://videomatedownloader.tech/
+- Free TikTok Video Downloader: https://freetiktokvideodownloader.com/
